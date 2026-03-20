@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "KBYx-ogoyCYMitlOXQ5oj"
+uri = "file://parriburger-qr.png"
+type = "image"
+title = "QR - Menú Digital ParriBurger"
