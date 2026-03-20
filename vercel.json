@@ -1,0 +1,13 @@
+{
+  "buildCommand": "pnpm --filter @workspace/menu-parriburger run build",
+  "outputDirectory": "artifacts/menu-parriburger/dist/public",
+  "installCommand": "pnpm install --no-frozen-lockfile",
+  "framework": null,
+  "env": {
+    "BASE_PATH": "/",
+    "NODE_ENV": "production"
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

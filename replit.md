@@ -4,6 +4,16 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Artifacts
+
+### `artifacts/menu-parriburger` — Menú Digital ParriBurger
+- React + Vite frontend-only app
+- Dark themed digital menu with food images
+- Sections: Hamburguesas, Acompañantes, Bebidas, Combo Familiar, QR Code
+- Uses `qrcode.react` for the shareable QR code at the bottom
+- Images in `public/images/`
+- Configured for Vercel deployment via `vercel.json` at monorepo root
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces

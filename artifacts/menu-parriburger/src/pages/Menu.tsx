@@ -1,3 +1,4 @@
+import { QRCodeSVG } from "qrcode.react";
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -318,8 +319,27 @@ export default function Menu() {
           </div>
         </div>
 
+        {/* QR Code */}
+        <div className="mt-8 rounded-xl border border-amber-700/40 bg-black/50 p-6 flex flex-col items-center gap-4">
+          <p className="text-amber-400 font-black uppercase tracking-widest text-sm">
+            ¡Comparte nuestro menú!
+          </p>
+          <div className="p-3 bg-white rounded-xl shadow-[0_0_25px_rgba(245,158,11,0.4)]">
+            <QRCodeSVG
+              value={window.location.origin}
+              size={160}
+              bgColor="#ffffff"
+              fgColor="#1a0a00"
+              level="M"
+            />
+          </div>
+          <p className="text-gray-400 text-xs text-center">
+            Escanea el QR para ver el menú digital
+          </p>
+        </div>
+
         {/* Footer - Contact */}
-        <div className="mt-8 rounded-xl border border-amber-800/30 bg-black/40 p-4">
+        <div className="mt-4 rounded-xl border border-amber-800/30 bg-black/40 p-4">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
             <div className="flex items-center gap-2">
               <span className="text-green-400 text-xl">📱</span>
