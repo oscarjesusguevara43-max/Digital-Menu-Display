@@ -310,10 +310,9 @@ export default function Menu() {
               4 Perros Americanos + 1 Pepsi de 1.5lt
             </p>
           </div>
-          <div className="absolute top-3 right-3 flex items-center justify-center shadow-[0_0_20px_rgba(245,158,11,0.6)]" style={{width: 72, height: 72, background: 'radial-gradient(circle at 40% 35%, #fbbf24, #d97706)', borderRadius: '50%', border: '3px solid #fef3c7'}}>
-            <div className="text-center leading-none">
-              <p className="text-black font-black text-2xl">10$</p>
-            </div>
+          <div className="absolute top-3 right-3 flex flex-col items-center justify-center shadow-[0_0_30px_rgba(245,158,11,0.8)]" style={{width: 90, height: 90, background: 'radial-gradient(circle at 38% 32%, #fde68a, #f59e0b, #b45309)', borderRadius: '50%', border: '4px solid #fff7ed'}}>
+            <p className="text-black font-black leading-none" style={{fontSize: '2rem'}}>10</p>
+            <p className="text-black font-black leading-none" style={{fontSize: '0.9rem', letterSpacing: '0.05em'}}>DÓLARES</p>
           </div>
         </div>
 
