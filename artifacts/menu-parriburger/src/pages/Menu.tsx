@@ -7,14 +7,14 @@ const items = {
       name: "Dark House",
       price: "2.5$",
       desc: "Pan artesanal, doble carne de res a la parrilla, doble queso cheddar, cebolla caramelizada, lechuga, tomate, tostón y salsas de la casa",
-      image: `${BASE}images/goti-burger.jpg`,
+      image: null,
       highlight: true,
     },
     {
       name: "Goti Burger",
       price: "2.5$",
       desc: "Pan artesanal, 100gr de milanesa de pollo a la parrilla, aros de cebolla, lechuga, tómate, tostón y salsas de la casa",
-      image: `${BASE}images/goti-burger.jpg`,
+      image: null,
       highlight: false,
     },
     {
@@ -46,10 +46,10 @@ const items = {
       highlight: false,
     },
     {
-      name: "Cronch Chicken",
+      name: "Salchipapas",
       price: "4$",
-      desc: "Pan artesanal, 150gr de pollo crispy, queso americano, aros de cebolla, lechuga y salsas de la casa",
-      image: `${BASE}images/cronch-chicken.jpg`,
+      desc: "Papas fritas con salchicha, pollo a la parrilla, maíz, queso mozzarella, salsa mostaza y salsas de la casa",
+      image: `${BASE}images/salchipapas.jpg`,
       highlight: true,
       wide: true,
     },
@@ -311,8 +311,10 @@ export default function Menu() {
               4 Perros Americanos + 1 Pepsi de 1.5lt
             </p>
           </div>
-          <div className="absolute top-3 right-3 bg-blue-600 rounded-full w-16 h-16 flex items-center justify-center shadow-lg border-2 border-white">
-            <p className="text-white font-black text-xl">10$</p>
+          <div className="absolute top-3 right-3 flex items-center justify-center shadow-[0_0_20px_rgba(245,158,11,0.6)]" style={{width: 72, height: 72, background: 'radial-gradient(circle at 40% 35%, #fbbf24, #d97706)', borderRadius: '50%', border: '3px solid #fef3c7'}}>
+            <div className="text-center leading-none">
+              <p className="text-black font-black text-2xl">10$</p>
+            </div>
           </div>
         </div>
 
