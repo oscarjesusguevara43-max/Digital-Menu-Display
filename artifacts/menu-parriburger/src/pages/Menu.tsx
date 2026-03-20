@@ -57,7 +57,7 @@ const items = {
       name: "Doble Cronch Chicken",
       price: "6$",
       desc: "Pan artesanal, 300gr de pollo crispy, triple queso americano, doble tocineta, aros de cebolla, lechuga y salsas de la casa",
-      image: `${BASE}images/cronch-chicken2.jpg`,
+      image: `${BASE}images/doble-cronch.jpg`,
       highlight: false,
       wide: true,
     },
