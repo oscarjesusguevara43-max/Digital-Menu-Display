@@ -190,10 +190,10 @@ export default function Menu() {
               Art Food!!
             </span>
           </div>
-          <div className="absolute top-3 right-3 bg-amber-500 rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
+          <div className="absolute top-3 right-3 bg-amber-500 rounded-full w-20 h-20 flex items-center justify-center shadow-lg">
             <div className="text-center">
-              <p className="text-black font-black text-lg leading-none">25%</p>
-              <p className="text-black font-bold text-xs">OFF</p>
+              <p className="text-black font-black text-xl leading-none">25%</p>
+              <p className="text-black font-bold leading-tight" style={{fontSize: '9px', letterSpacing: '0.03em'}}>DESCUENTO</p>
             </div>
           </div>
         </div>
